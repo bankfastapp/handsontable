@@ -57,7 +57,7 @@
     "@babel/preset-typescript": "^7.13.0",
     "@handsontable/angular": "~15.3.0",
     "@octokit/rest": "^18.6.7",
-    "@playwright/test": "1.45.x",
+    "@playwright/test": "1.56.x",
     "@types/node": "^20.11.27",
     "@vuepress/plugin-active-header-links": "^1.9.10",
     "@vuepress/shared-utils": "^1.9.10",
