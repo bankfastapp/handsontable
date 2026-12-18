@@ -121,7 +121,7 @@
     "eslint-plugin-jsdoc": "^32.3.3",
     "execa": "^5.0.0",
     "fs-extra": "^4.0.2",
-    "glob": "^7.1.2",
+    "glob": "^15.0.8",
     "global-jsdom": "^8.7.0",
     "html-parse-stringify": "^3.0.1",
     "html-webpack-plugin": "^4.5.2",
