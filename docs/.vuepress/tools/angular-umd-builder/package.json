@@ -9,6 +9,7 @@
     "umd-builder:full-build": "npm run umd-builder:install && npm run umd-builder:build-umd && npm run umd-builder:clean"
   },
   "devDependencies": {
+    "terser-webpack-plugin": "^5.6.1",
     "webpack": "5.99.7",
     "webpack-cli": "5.1.4"
   }
