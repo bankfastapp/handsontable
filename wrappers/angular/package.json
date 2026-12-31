@@ -76,7 +76,7 @@
     "@angular-devkit/build-angular": "20.3.43",
     "@angular/localize": "20.3.34",
     "@angular/service-worker": "20.3.34",
-    "@angular/cli": "20.3.43",
+    "@angular/cli": "22.3.2",
     "@angular/compiler-cli": "20.3.34",
     "@types/jasmine": "3.6.9",
     "@types/node": "^22.0.0",
