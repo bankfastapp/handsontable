@@ -1,6 +1,6 @@
 import path from 'path';
 import fse from 'fs-extra';
-import glob from 'glob';
+import { globSync } from 'glob';
 import { displayErrorMessage, displayWarningMessage } from '../../scripts/utils/console.mjs';
 
 const TARGET_PATH = './tmp/';
@@ -22,7 +22,7 @@ FILES_TO_COPY.forEach((fileToCopy) => {
   let foundFiles = [fileToCopy];
 
   if (isPatternMode) {
-    foundFiles = glob.sync(fileToCopy.pattern);
+    foundFiles = globSync(fileToCopy.pattern);
     // slice a path off the bottom of the paths e.g. for value 1 it
     // slices path from `./types/base.d.ts` to `./base.d.ts`.
     pathSlice = fileToCopy.pathSlice;
@@ -60,7 +60,7 @@ const groupedExports = EXPORTS_RULES.flatMap((rule) => {
   }
 
   const rules = {};
-  const foundFiles = glob.sync(`${rule}`, { cwd: TARGET_PATH });
+  const foundFiles = globSync(`${rule}`, { cwd: TARGET_PATH, dotRelative: true });
 
   foundFiles.forEach((filePath) => {
     if (!filePath.startsWith('./dist/') && regexpJSFiles.test(filePath)) {

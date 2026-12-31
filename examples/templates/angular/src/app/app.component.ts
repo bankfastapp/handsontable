@@ -3,6 +3,7 @@ import { HotTableModule } from '@handsontable/angular';
 import Handsontable from 'handsontable';
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss']
