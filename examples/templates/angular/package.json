@@ -18,33 +18,33 @@
     "test": "node spec/support/jasmine.config.js"
   },
   "dependencies": {
-    "@angular/animations": "11.2.7",
-    "@angular/common": "11.2.7",
-    "@angular/compiler": "11.2.7",
-    "@angular/core": "11.2.7",
-    "@angular/forms": "11.2.7",
-    "@angular/platform-browser": "11.2.7",
-    "@angular/platform-browser-dynamic": "11.2.7",
+    "@angular/animations": "20.3.33",
+    "@angular/common": "20.3.33",
+    "@angular/compiler": "20.3.33",
+    "@angular/core": "20.3.33",
+    "@angular/forms": "20.3.33",
+    "@angular/platform-browser": "20.3.33",
+    "@angular/platform-browser-dynamic": "20.3.33",
     "@angular/router": "20.3.33",
-    "@handsontable/angular": "latest",
-    "handsontable": "latest",
+    "@handsontable/angular": "16.2.0",
+    "handsontable": "16.2.0",
     "rxjs": "6.6.7",
     "tslib": "2.1.0",
-    "zone.js": "0.10.3"
+    "zone.js": "0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "0.1102.7",
-    "@angular/localize": "11.2.7",
-    "@angular/service-worker": "11.2.7",
-    "@angular/cli": "11.2.7",
-    "@angular/compiler-cli": "11.2.7",
+    "@angular-devkit/build-angular": "20.3.43",
+    "@angular/localize": "20.3.33",
+    "@angular/service-worker": "20.3.33",
+    "@angular/cli": "20.3.43",
+    "@angular/compiler-cli": "20.3.33",
     "@types/jasmine": "3.6.9",
-    "@types/node": "12.20.7",
+    "@types/node": "^22.0.0",
     "jasmine": "3.7.0",
     "jasmine-console-reporter": "3.1.0",
     "puppeteer": "7.1.0",
-    "ts-node": "8.3.0",
-    "typescript": "4.0.7"
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
   },
   "license": "SEE LICENSE IN LICENSE.txt"
 }

@@ -2,6 +2,7 @@ import { Component, ViewEncapsulation } from "@angular/core";
 import { getData } from "./utils/data";
 
 @Component({
+  standalone: false,
   encapsulation: ViewEncapsulation.None,
   selector: "data-grid",
   templateUrl: "./data-grid.component.html",

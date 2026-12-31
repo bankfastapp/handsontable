@@ -63,6 +63,9 @@
     "@angular/router": ">=12.0.0",
     "handsontable": "^15.0.0"
   },
+  "peerDependenciesMeta": {
+    "@angular/router": { "optional": true }
+  },
   "dependencies": {
     "handsontable": "^15.0.0",
     "rxjs": "^7.8.1",
@@ -94,7 +97,6 @@
     "@angular/forms": "^17.0.0",
     "@angular/platform-browser": "^17.0.0",
     "@angular/platform-browser-dynamic": "^17.0.0",
-    "@angular/router": "^20.3.33",
     "@typescript-eslint/eslint-plugin": "7.3.1",
     "@typescript-eslint/eslint-plugin-tslint": "^7.0.2",
     "@typescript-eslint/parser": "7.3.1",

@@ -14,8 +14,8 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "@ngneat/falso": "^7.1.1",
-    "handsontable": "latest",
-    "@handsontable/react-wrapper": "latest"
+    "handsontable": "15.3.0",
+    "@handsontable/react-wrapper": "15.3.0"
   },
   "devDependencies": {
     "cross-env": "7.0.3",
@@ -26,7 +26,7 @@
     "@types/react-dom": "^18.2.7",
     "@typescript-eslint/eslint-plugin": "^6.0.0",
     "@typescript-eslint/parser": "^6.0.0",
-    "@vitejs/plugin-react": "^4.7.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^8.45.0",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.3",

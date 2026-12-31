@@ -62,14 +62,13 @@
             "builder": "@angular-devkit/build-angular:dev-server",
             "configurations": {
               "development": {
-                "browserTarget": "handsontable-angular:build:development"
+                "buildTarget": "handsontable-angular:build:development"
               }
             },
             "defaultConfiguration": "development"
           }
         }
       }
-    },
-    "defaultProject": "handsontable-angular"
+    }
   }
   
