@@ -1,4 +1,4 @@
-const { RawSource } = require('webpack-sources');
+const { RawSource } = require('webpack').sources;
 
 class CssCharsetCleanupPlugin {
   apply(compiler) {

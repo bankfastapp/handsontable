@@ -7,7 +7,7 @@ const path = require('path');
 module.exports.create = function create(envArgs) {
   const config = configFactory.create(envArgs);
 
-  const entry = glob.sync('./src/styles/themes/*.scss').reduce((obj, el) => {
+  const entry = glob.sync('./src/styles/themes/*.scss', { dotRelative: true }).reduce((obj, el) => {
     obj[path.parse(el).name] = el;
 
     return obj
