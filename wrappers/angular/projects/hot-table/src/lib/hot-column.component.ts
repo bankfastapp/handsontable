@@ -9,6 +9,7 @@ import { HotTableComponent } from './hot-table.component';
 import Handsontable from 'handsontable/base';
 
 @Component({
+  standalone: false,
   selector: 'hot-column',
   template: '',
 })

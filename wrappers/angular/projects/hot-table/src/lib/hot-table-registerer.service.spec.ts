@@ -4,6 +4,7 @@ import Handsontable from 'handsontable/base';
 import { HotTableModule, HotTableRegisterer } from '@handsontable/angular';
 
 @Component({
+  standalone: false,
   selector: 'hot-test-component',
   template: ''
 })

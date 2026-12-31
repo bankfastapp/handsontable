@@ -9,6 +9,7 @@ import {
 registerCellType(DateCellType);
 
 @Component({
+  standalone: false,
   selector: 'hot-test-component',
   template: ''
 })

@@ -12,6 +12,7 @@ import {
 registerPlugin(CopyPaste);
 
 @Component({
+  standalone: false,
   selector: 'hot-test-component',
   template: ''
 })
