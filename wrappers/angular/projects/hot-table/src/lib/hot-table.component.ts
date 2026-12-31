@@ -18,6 +18,7 @@ import { HotSettingsResolver } from './hot-settings-resolver.service';
 import { HotColumnComponent } from './hot-column.component';
 
 @Component({
+  standalone: false,
   selector: 'hot-table',
   template: '<div #container [id]="hotId"></div>',
   encapsulation: ViewEncapsulation.None,
